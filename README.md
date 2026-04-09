@@ -1,16 +1,56 @@
-## Hi there 👋
+# 👋 Fábio Câmara
 
-<!--
-**fabio-camara/fabio-camara** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cybersecurity Specialist | Web Developer | Infrastructure Architect
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Sobre mim
+
+Sou especialista em cibersegurança e desenvolvimento de sistemas web,
+com foco em aplicações seguras, escaláveis e de alta performance.
+
+Atuo com:
+- Pentest Web
+- SIEM (Wazuh)
+- Infraestrutura Linux
+- Desenvolvimento PHP
+- Sistemas ERP e SaaS
+
+---
+
+## 🔐 Stack de Segurança
+
+- Wazuh (SIEM)
+- Suricata
+- pfSense
+- Hardening Linux
+- OWASP Top 10
+
+---
+
+## ⚙️ Stack de Desenvolvimento
+
+- PHP (7.4+)
+- PostgreSQL / MySQL / Oracle
+- JavaScript / AJAX
+- Apache / Linux Server
+
+---
+
+## 📊 Projetos em destaque
+
+🚧 Em construção...
+
+---
+
+## 🌐 Contato
+
+- Site: https://fabiocamara.eti.br/
+- LinkedIn: https://br.linkedin.com/in/fabio-camara
+- Instagram: https://www.instagram.com/w.dvlpr/
+
+---
+
+## 🧠 Objetivo
+
+Construir soluções seguras e escaláveis e evoluir na posição de CTO.
